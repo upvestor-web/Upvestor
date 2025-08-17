@@ -1,0 +1,41 @@
+# Laravel
+/vendor/
+/node_modules/
+/public/storage
+/storage/*.key
+.env
+.env.*.php
+.env.php
+.env.*.json
+
+# Cache & Logs
+/storage/logs/*
+/storage/framework/*
+/bootstrap/cache/*
+
+# Composer & NPM
+composer.lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backups & archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+/public_html/backup.zip
+/public_html/backups/
+
+# Other
+npm-debug.log
+yarn-error.log
