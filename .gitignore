@@ -1,40 +1,47 @@
-# Laravel
+# Laravel / PHP
 /vendor/
 /node_modules/
-/public/storage
-/storage/*.key
+
+# Env / secrets
 .env
+.env.*.local
 .env.*.php
-.env.php
 .env.*.json
 
-# Cache & Logs
+# Storage & runtime
+/public/storage
+/storage/*.key
 /storage/logs/*
 /storage/framework/*
 /bootstrap/cache/*
 
-# Composer & NPM
-composer.lock
-package-lock.json
-yarn.lock
-pnpm-lock.yaml
+# Public build artifacts
+/public/hot
+/public/build
+/public/mix-manifest.json
+/public/**/*.map
 
-# IDE / Editor
-.vscode/
-.idea/
-*.iml
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Backups & archives
+# Hosting leftovers
+public_html/
 *.zip
 *.tar
 *.tar.gz
 *.rar
-/public_html/backup.zip
-/public_html/backups/
+*.bak
+*.backup
+*.tmp
+
+# Logs / misc
+*.log
+*.cache
+*.swp
+
+# IDE / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db/public_html/backups/
 
 # Other
 npm-debug.log
